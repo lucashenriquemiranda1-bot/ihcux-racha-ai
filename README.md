@@ -57,4 +57,5 @@ O aplicativo RachaAí foi projetado para simplificar a divisão de contas em gru
 
 ## Protótipo
 
-![Protótipo do RachaAí](prototipo/prototipo.jpg)
+<img width="3120" height="1281" alt="prototipo" src="https://github.com/user-attachments/assets/5275d326-e285-427b-a140-b0418a13da08" />
+
